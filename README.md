@@ -1,7 +1,8 @@
 # Desafio-IA-DIO
+<img src="https://github.com/OneIsaque/Desafio-IA-DIO/blob/teste/resultados/imagens/menor-octocat-1754504785035.png"  style="float: right; margin-left: 10px;"  width="150">
+
 Este é um local de armazenamento prático de desafios com IA praticados por mim pela DIO, do curso(Bradesco - GenAI &amp; Dados)
 
-<img src="https://static.vecteezy.com/system/resources/previews/015/271/968/non_2x/business-man-flat-icon-design-human-resource-and-businessman-icon-concept-man-icon-in-trendy-flat-style-symbol-for-your-web-site-design-logo-app-vector.jpg"  style="float: right; margin-left: 10px;"  width="150">
 
 
 # 📚 Reserva de Emergência — Miniguia de Estudo com IA
@@ -31,8 +32,8 @@ pensamento crítico ao uso estratégico de IA.
 ├── 📁 prompts/
 │   └── prompts-utilizados.md
 ├── 📁 guia/
-│   ├── resumos.md
 │   └── glossario.md
+│   └── resumos.md
 └── 📁 resultados/
     └── respostas-notebooklm.md
 ```
@@ -96,6 +97,10 @@ pensamento crítico ao uso estratégico de IA.
 - Markdown — Organização dos materiais
 
 ---
+
+## Começe por aqui:
+
+Forma de uso para melhor experiência: [[aqui](https://github.com/OneIsaque/Desafio-IA-DIO/tree/teste/guia)]
 
 
 ## 👤 Autor : [Isaque João P.](https://github.com/OneIsaque/#-autor)
