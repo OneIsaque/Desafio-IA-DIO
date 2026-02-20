@@ -76,7 +76,7 @@ pensamento crítico ao uso estratégico de IA.
 
 ## 🤖 Acesse o Notebook
 
-👉 [Clique aqui para acessar o caderno no NotebookLM](URL_DO_SEU_NOTEBOOK)
+👉 [Clique aqui para acessar o caderno no NotebookLM](https://notebooklm.google.com/notebook/92f56fba-0cb2-45c8-944c-4fa77fd4d72f?authuser=2)
 
 ---
 
@@ -97,8 +97,11 @@ pensamento crítico ao uso estratégico de IA.
 
 ---
 
-## 👤 Autor
 
-**[Seu Nome]**
-[LinkedIn](https://linkedin.com/in/seu-perfil) •
-[GitHub](https://github.com/seu-usuario)
+## 👤 Autor : [Isaque João P.](https://github.com/OneIsaque/#-autor)
+
+**contato:**
+
+• [LinkedIn](https://www.linkedin.com/in/isaque-jo%C3%A3o-59b466263/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BX%2FwUnAk7TjCSM1RA74eq3A%3D%3D)  •  [GitHub](https://github.com/OneIsaque) 
+• E-mail: isaquezzks@gmail.com
+
