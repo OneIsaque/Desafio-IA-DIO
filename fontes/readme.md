@@ -22,25 +22,23 @@
 
 ## Vídeos de Referência 👇
 
- 1. [   ![Youtube](https://i.pinimg.com/1200x/07/57/b4/0757b4dea34fc998990256a3841d6e15.jpg)](https://www.youtube.com/watch?v=EgVeWLDami4)
-    
+1. [<img src="https://github.com/OneIsaque/Desafio-IA-DIO/blob/teste/resultados/imagens/youtube-icon.png" alt="Youtube" width="235px">](https://www.youtube.com/watch?v=EgVeWLDami4)
+
 ---
 
-  2.  [![Youtube](https://i.pinimg.com/1200x/07/57/b4/0757b4dea34fc998990256a3841d6e15.jpg)](https://www.youtube.com/watch?v=zglGo7tJsX8)
-    
-    
+2. [<img src="https://github.com/OneIsaque/Desafio-IA-DIO/blob/teste/resultados/imagens/youtube-icon.png" alt="Youtube" width="235px">](https://www.youtube.com/watch?v=zglGo7tJsX8)
+
 ---
 
-  
-  3.  [![Youtube](https://i.pinimg.com/1200x/07/57/b4/0757b4dea34fc998990256a3841d6e15.jpg)](https://www.youtube.com/watch?v=gOlDwdKnRPc)
-    
-    
+3. [<img src="https://github.com/OneIsaque/Desafio-IA-DIO/blob/teste/resultados/imagens/youtube-icon.png" alt="Youtube" width="235px">](https://www.youtube.com/watch?v=gOlDwdKnRPc)
+
 ---
 
-  
-   4. [![Youtube](https://i.pinimg.com/1200x/07/57/b4/0757b4dea34fc998990256a3841d6e15.jpg)](https://www.youtube.com/watch?v=zHcDITToqKg)
+4. [<img src="https://github.com/OneIsaque/Desafio-IA-DIO/blob/teste/resultados/imagens/youtube-icon.png" alt="Youtube" width="235px">](https://www.youtube.com/watch?v=zHcDITToqKg)
 
-    
 ---
 
-**[[Voltar para a página principal]()]**
+
+**[[Voltar para a página principal](https://github.com/OneIsaque/Desafio-IA-DIO/tree/teste/resultados/imagens/youtube-icon.png)]**
+
+---
